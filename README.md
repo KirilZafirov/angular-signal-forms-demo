@@ -2,6 +2,17 @@
 
 A small Angular 22 demo exploring explicit forms, reusable controls and configuration-driven forms. The extended team-booking checkpoint is loaded by default.
 
+![Team booking form with organizer, attendees, billing and simulated API responses](docs/team-booking.png)
+
+## Try a booking
+
+After starting the demo locally, open the team booking page at `/`.
+
+1. Enter an organizer name and email, then select **Add attendee**. Fill in both attendees with different email addresses.
+2. Select **I need a company invoice** and fill in the billing details that appear.
+3. Under **Next simulated response**, choose **Attendee email rejected** and select **Book team seats**. The second attendee gets the error.
+4. Change that attendee’s email, switch the simulated response to **Confirmed**, and submit again. Open **Inspect nested model and last API payload** to compare the form state with the submitted data.
+
 ## Run locally
 
 Use Node 22.22.3 (see `.nvmrc`), then:
@@ -51,3 +62,4 @@ The production build is generated into `dist/`. After building, `node scripts/se
 API responses are simulated in memory. No real registrations, payments, credentials or backend are used. Submission snapshots stay on the device. The description interpreter supports a limited vocabulary. The dynamic renderer supports flat string-valued fields, while the explicit booking demonstrates nested groups and arrays. Client validation does not replace server validation.
 
 Official Angular references are in `SOURCES.md`.
+
